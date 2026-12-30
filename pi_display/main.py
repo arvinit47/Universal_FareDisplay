@@ -564,7 +564,7 @@ class FareDisplay:
         self._label_box_on(bg, self._grid_rect(columns, rows, 10, 3, 3, 1), via_label, via_hin)
 
         # Row 5 Labels
-        self._label_box_on(bg, self._grid_rect(columns, rows, 0, 4, 4, 1), "Operator\nName", "ऑपरेटर")
+        self._label_box_on(bg, self._grid_rect(columns, rows, 0, 4, 4, 1), "Operator Name", "ऑपरेटर")
 
         # Footer Marquee Bar
         marquee_rect = pygame.Rect(0, height - marquee_height, width, marquee_height)
